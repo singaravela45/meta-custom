@@ -9,6 +9,12 @@ IMAGE_FEATURES += " \
 "
 IMAGE_LINGUAS = " "
 
+inherit core-image extrausers
+EXTRA_USERS_PARAMS = " \
+    usermod -p '\$6\$jwQuEbK4sX5f4gao\$oUEeHga4ah8NquPOBTtLgoj/TsXn6vBf84dReuFwEISZK4T5qMCw00p1agl4r9MVzINi3I7eR/vrlzJCjXfR8.' root; \
+"
+#default password = password
+
 IMAGE_OVERHEAD_FACTOR ?= "1.3"
 IMAGE_ROOTFS_SIZE ?= "524288"
 IMAGE_ROOTFS_EXTRA_SPACE = "4096"
