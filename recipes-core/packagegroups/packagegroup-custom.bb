@@ -14,5 +14,4 @@ RDEPENDS:${PN} = " \
     v4l-utils \
     usbutils \
     nano \
-    kernel-module-uvcvideo \
 "
